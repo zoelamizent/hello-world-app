@@ -38,7 +38,7 @@ The site has no build step and no dependencies.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/hello-world-app.git
+   git clone https://github.com/zoelamizent/hello-world-app.git
    cd hello-world-app
    ```
 2. Open `index.html` in any modern browser. You can double-click it, or run:
