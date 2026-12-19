@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AmIzent Tech · Your friendly agent to upskill</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    <div class="grid"></div>
+  </div>
+
+  <header class="nav">
+    <div class="logo"><span class="logo-dot"></span>AmIzent<b>Tech</b></div>
+  </header>
+
+  <main class="hero">
+    <!-- Left: text -->
+    <section class="copy">
+      <span class="pill">🚀 Your upskilling journey starts here</span>
+      <h1>Hi <span class="wave">👋</span> <span class="friends">FRIENDS</span></h1>
+      <h2>Welcome to <span class="brand">AmIzent Tech</span></h2>
+      <p class="tagline">
+        Level up in <span id="skill" class="typed"></span><span class="cursor">|</span><br>
+        with a friendly agent guiding every step.
+      </p>
+      <div class="actions">
+        <a href="#" class="btn primary">Start Upskilling →</a>
+        <a href="#" class="btn ghost" id="meet">Meet your Agent</a>
+      </div>
+    </section>
+
+    <!-- Right: agent symbol + caption -->
+    <section class="stage">
+     <div class="duo">
+      <div class="robot-zone">
+      <div class="bubble" id="bubble">Hi friend! Click me 👋</div>
+
+      <div class="orbit" aria-hidden="true">
+        <span>🧠</span><span>☁️</span><span>📊</span><span>💡</span>
+      </div>
+      <div class="ring" aria-hidden="true"></div>
+
+      <button class="agent" id="agent" aria-label="Your friendly agent">
+        <svg viewBox="0 0 220 250" width="240" height="272">
+          <defs>
+            <linearGradient id="head" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#6366f1"/>
+            </linearGradient>
+            <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#4f46e5"/>
+            </linearGradient>
+          </defs>
+          <line x1="110" y1="22" x2="110" y2="48" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"/>
+          <circle class="beacon" cx="110" cy="16" r="10" fill="#22d3ee"/>
+          <rect x="22" y="78" width="16" height="36" rx="8" fill="#6366f1"/>
+          <rect x="182" y="78" width="16" height="36" rx="8" fill="#6366f1"/>
+          <rect x="36" y="46" width="148" height="108" rx="32" fill="url(#head)"/>
+          <rect x="54" y="66" width="112" height="66" rx="22" fill="#0f0b2e"/>
+          <g id="pupils">
+            <circle class="eye" cx="86" cy="96" r="11" fill="#22d3ee"/>
+            <circle class="eye" cx="134" cy="96" r="11" fill="#22d3ee"/>
+          </g>
+          <path d="M92 116 Q110 128 128 116" stroke="#22d3ee" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <circle cx="68" cy="118" r="6" fill="#f472b6" opacity=".6"/>
+          <circle cx="152" cy="118" r="6" fill="#f472b6" opacity=".6"/>
+          <rect x="62" y="162" width="96" height="76" rx="24" fill="url(#body)"/>
+          <path class="heart" d="M110 214 l-14-14 a8 8 0 0 1 14-10 a8 8 0 0 1 14 10z" fill="#f472b6"/>
+          <rect class="arm-wave" x="158" y="168" width="40" height="16" rx="8" fill="#6366f1"/>
+          <rect x="22" y="178" width="40" height="16" rx="8" fill="#6366f1"/>
+        </svg>
+      </button>
+      </div>
+
+      <!-- AmIzent logo beside the robot -->
+      <div class="logo-badge">
+        <img src="assets/amizent-logo.png" alt="AmIzent Tech Services logo" width="190" height="190">
+      </div>
+     </div>
+
+      <p class="caption"><span class="live"></span>Your friendly agent to upskill</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
