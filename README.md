@@ -71,7 +71,7 @@ To serve it locally instead, run `npx serve .` or `python -m http.server`.
 ## 📌 Roadmap
 
 - [ ] Link the **Start Upskilling** button to a courses page
-- [ ] Add the logo to the nav bar and use it as the favicon
+- [x] Add the logo to the nav bar and use it as the favicon
 - [x] Deploy with GitHub Pages
 
 ---
