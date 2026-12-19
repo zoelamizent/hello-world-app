@@ -1,5 +1,7 @@
 # AmIzent Tech · Your Friendly Agent to Upskill
 
+🌐 **Live site:** https://zoelamizent.github.io/hello-world-app/
+
 An animated, single-page welcome site for **AmIzent Tech**. It greets visitors with
 "Hi 👋 FRIENDS", introduces a friendly robot agent, and shows the AmIzent logo
 beside it.
@@ -70,7 +72,7 @@ To serve it locally instead, run `npx serve .` or `python -m http.server`.
 
 - [ ] Link the **Start Upskilling** button to a courses page
 - [ ] Add the logo to the nav bar and use it as the favicon
-- [ ] Deploy with GitHub Pages
+- [x] Deploy with GitHub Pages
 
 ---
 
