@@ -18,6 +18,11 @@ beside it.
 - **Orbiting icons** (🧠 ☁️ 📊 💡) circle the agent.
 - **AmIzent logo badge**: a glowing round badge that floats out of step with the
   robot.
+- **Sticky menu**: About, Courses and Contact us links, with the logo in the
+  right corner. It turns into a hamburger menu on phones and highlights the
+  section you're reading.
+- **About, Courses and Contact sections**: five course cards, plus a contact
+  form that opens the visitor's email app with the message filled in.
 - **Modern look**: dark theme, drifting gradient blobs, frosted-glass caption.
 - **Responsive**: the layout stacks into one column on small screens.
 - **Accessible**: animation turns off for visitors who choose reduced motion.
@@ -70,7 +75,8 @@ To serve it locally instead, run `npx serve .` or `python -m http.server`.
 
 ## 📌 Roadmap
 
-- [ ] Link the **Start Upskilling** button to a courses page
+- [x] Link the **Start Upskilling** button to the courses section
+- [ ] Set `CONTACT_EMAIL` in `app.js` so the contact form can send enquiries
 - [x] Add the logo to the nav bar and use it as the favicon
 - [x] Deploy with GitHub Pages
 

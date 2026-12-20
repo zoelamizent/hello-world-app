@@ -56,3 +56,59 @@ function talk() {
 
 agent.addEventListener("click", talk);
 document.getElementById("meet").addEventListener("click", (e) => { e.preventDefault(); talk(); });
+
+// ---------- Mobile menu (hamburger) ----------
+const menu = document.getElementById("menu");
+const menuToggle = document.getElementById("menuToggle");
+
+function setMenu(open) {
+  menu.classList.toggle("open", open);
+  menuToggle.setAttribute("aria-expanded", String(open));
+  menuToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+}
+menuToggle.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+
+// ---------- Highlight the menu link of the section on screen ----------
+const menuLinks = [...menu.querySelectorAll("a")];
+const sectionWatcher = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    menuLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
+  });
+}, { rootMargin: "-45% 0px -50% 0px" }); // "on screen" = crossing the middle of the viewport
+document.querySelectorAll("section[id]").forEach((s) => sectionWatcher.observe(s));
+
+// ---------- Fade cards in as they scroll into view ----------
+const revealWatcher = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) { entry.target.classList.add("visible"); revealWatcher.unobserve(entry.target); }
+  });
+}, { threshold: 0.15 });
+document.querySelectorAll(".reveal").forEach((el, i) => {
+  el.style.transitionDelay = `${(i % 5) * 80}ms`; // small stagger between cards
+  revealWatcher.observe(el);
+});
+
+// ---------- Contact form ----------
+// Put the address enquiries should go to here, e.g. "info@yourdomain.com".
+const CONTACT_EMAIL = "";
+
+const form = document.getElementById("contactForm");
+const formNote = document.getElementById("formNote");
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  if (!CONTACT_EMAIL) {
+    formNote.textContent = "Our contact email is coming soon — please check back shortly!";
+    return;
+  }
+  const data = new FormData(form);
+  const subject = `Course enquiry: ${data.get("course")}`;
+  const body = `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nCourse: ${data.get("course")}\n\n${data.get("message")}`;
+  // Opens the visitor's email app with the message pre-filled
+  window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  formNote.textContent = "Opening your email app… thanks for reaching out! 💌";
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();

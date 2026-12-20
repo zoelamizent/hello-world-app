@@ -17,8 +17,23 @@
     <div class="grid"></div>
   </div>
 
-  <header class="nav">
-    <div class="logo"><img class="logo-mark" src="assets/amizent-logo.png" alt="" width="40" height="40">AmIzent<b>Tech</b></div>
+  <header class="nav" id="top">
+    <a href="#top" class="wordmark">AmIzent<b>Tech</b></a>
+
+    <nav class="menu" id="menu" aria-label="Main menu">
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact" class="menu-cta">Contact us</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- Logo in the right corner -->
+    <a href="#top" class="logo-corner" aria-label="AmIzent Tech home">
+      <img class="logo-mark" src="assets/amizent-logo.png" alt="AmIzent Tech Services logo" width="52" height="52">
+    </a>
   </header>
 
   <main class="hero">
@@ -32,7 +47,7 @@
         with a friendly agent guiding every step.
       </p>
       <div class="actions">
-        <a href="#" class="btn primary">Start Upskilling →</a>
+        <a href="#courses" class="btn primary">Start Upskilling →</a>
         <a href="#" class="btn ghost" id="meet">Meet your Agent</a>
       </div>
     </section>
@@ -88,6 +103,108 @@
       <p class="caption"><span class="live"></span>Your friendly agent to upskill</p>
     </section>
   </main>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <span class="eyebrow">About us</span>
+    <h3 class="section-title">Learning that feels like having a <span class="brand">friend beside you</span></h3>
+    <p class="section-lead">
+      AmIzent Tech helps people build job-ready tech skills. You get hands-on
+      projects and a friendly agent that guides you, so you never learn alone.
+    </p>
+    <div class="about-grid">
+      <article class="glass-card reveal">
+        <div class="card-icon">🤝</div>
+        <h4>Friendly guidance</h4>
+        <p>Your agent explains concepts simply, answers questions and keeps you motivated.</p>
+      </article>
+      <article class="glass-card reveal">
+        <div class="card-icon">🛠️</div>
+        <h4>Learn by doing</h4>
+        <p>Every topic ends with a real project you can show in your portfolio.</p>
+      </article>
+      <article class="glass-card reveal">
+        <div class="card-icon">📈</div>
+        <h4>Grow at your pace</h4>
+        <p>Short daily lessons that fit your schedule, from beginner to pro.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== COURSES ===================== -->
+  <section class="section" id="courses">
+    <span class="eyebrow">Courses</span>
+    <h3 class="section-title">Pick your <span class="brand">upskilling path</span></h3>
+    <p class="section-lead">Five tracks, each one guided by your friendly agent.</p>
+    <div class="course-grid">
+      <article class="course-card reveal" style="--accent: var(--violet)">
+        <div class="card-icon">🤖</div>
+        <h4>AI &amp; Agents</h4>
+        <p>Prompting, LLM apps and building your own AI agents.</p>
+        <a href="#contact" class="course-link">Enquire →</a>
+      </article>
+      <article class="course-card reveal" style="--accent: var(--cyan)">
+        <div class="card-icon">☁️</div>
+        <h4>Cloud</h4>
+        <p>Deploy, scale and secure apps on the major cloud platforms.</p>
+        <a href="#contact" class="course-link">Enquire →</a>
+      </article>
+      <article class="course-card reveal" style="--accent: var(--pink)">
+        <div class="card-icon">📊</div>
+        <h4>Data Science</h4>
+        <p>Python, SQL, data analysis and machine learning basics.</p>
+        <a href="#contact" class="course-link">Enquire →</a>
+      </article>
+      <article class="course-card reveal" style="--accent: #fbbf24">
+        <div class="card-icon">💻</div>
+        <h4>Web Development</h4>
+        <p>HTML, CSS and JavaScript up to full-stack apps.</p>
+        <a href="#contact" class="course-link">Enquire →</a>
+      </article>
+      <article class="course-card reveal" style="--accent: #4ade80">
+        <div class="card-icon">🛡️</div>
+        <h4>Cyber Security</h4>
+        <p>Protect systems, spot threats and learn security best practice.</p>
+        <a href="#contact" class="course-link">Enquire →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section" id="contact">
+    <span class="eyebrow">Contact us</span>
+    <h3 class="section-title">Let's start your <span class="brand">journey together</span></h3>
+    <p class="section-lead">Send us a message and we'll help you choose the right course.</p>
+
+    <form class="contact-form glass-card reveal" id="contactForm">
+      <div class="field">
+        <label for="cName">Your name</label>
+        <input id="cName" name="name" type="text" placeholder="Jane Doe" required>
+      </div>
+      <div class="field">
+        <label for="cEmail">Your email</label>
+        <input id="cEmail" name="email" type="email" placeholder="you@example.com" required>
+      </div>
+      <div class="field">
+        <label for="cCourse">Interested in</label>
+        <select id="cCourse" name="course">
+          <option>AI &amp; Agents</option><option>Cloud</option><option>Data Science</option>
+          <option>Web Development</option><option>Cyber Security</option><option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label for="cMsg">Message</label>
+        <textarea id="cMsg" name="message" rows="4" placeholder="Tell us what you'd like to learn…"></textarea>
+      </div>
+      <button type="submit" class="btn primary full">Send message ✉️</button>
+      <p class="form-note" id="formNote" role="status"></p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <img src="assets/amizent-logo.png" alt="" width="36" height="36">
+    <span>© <span id="year"></span> AmIzent Tech Services · Your friendly agent to upskill</span>
+  </footer>
 
   <script src="app.js"></script>
 </body>
